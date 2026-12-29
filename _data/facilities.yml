@@ -15,7 +15,7 @@
   short: "HST"
   instrument: "Archival imaging"
   image: "hst.jpg"
-  credit: ""
+  credit: "NASA (STS-125 crew)"
 
 - name: "W. M. Keck Observatory"
   short: ""
