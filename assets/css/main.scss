@@ -148,6 +148,76 @@ html[data-theme="dark"] .pub-authors b {
   border-radius: 6px;
 }
 
+/* ===== Research: sơ đồ phương pháp (_includes/research-method.html) ===== */
+.method-fig { display: block; }
+.method {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.15fr 0.9fr;
+  grid-template-areas:
+    "img mass model result"
+    "spec kin model result";
+  gap: 1em 2em;
+  margin-bottom: 0.9em;
+}
+.method__box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.8em 0.9em;
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+.method__box p { margin: 0; line-height: 1.35; }
+.method__box .method__step {
+  font-size: 0.72em;
+  color: color-mix(in srgb, currentColor 70%, transparent);
+}
+.method__box .method__name { font-size: 0.9em; font-weight: 600; }
+.method__box .method__tool {
+  margin-top: 0.35em;
+  font-size: 0.75em;
+  color: color-mix(in srgb, currentColor 75%, transparent);
+}
+.method__box--img { grid-area: img; }
+.method__box--spec { grid-area: spec; }
+.method__box--mass { grid-area: mass; }
+.method__box--kin { grid-area: kin; }
+.method__box--model { grid-area: model; }
+.method__box--result { grid-area: result; border-width: 2px; border-color: currentColor; }
+.method__box:not(.method__box--result)::after {
+  content: "→";
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  width: 2em;
+  margin-left: 1px;
+  text-align: center;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+@media (max-width: 760px) {
+  .method {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "img spec"
+      "mass kin"
+      "model model"
+      "result result";
+    gap: 1.8em 0.8em;
+  }
+  .method__box:not(.method__box--result)::after {
+    content: "↓";
+    left: 0;
+    top: 100%;
+    width: 100%;
+    margin: 0;
+    line-height: 1.8em;
+    transform: none;
+  }
+}
+
 /* ===== Outreach: lưới thẻ sự kiện + cửa sổ chi tiết ===== */
 /* Xóa đoạn "Outreach: lưới thẻ sự kiện" cũ trong main.scss rồi dán đoạn này vào cuối file */
 

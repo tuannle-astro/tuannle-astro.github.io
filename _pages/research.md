@@ -17,10 +17,17 @@ GHI CHÚ (Liquid comment: KHÔNG xuất ra HTML, kể cả khi View Source)
 
 We never see a black hole directly in these measurements. What we see is how stars and gas move around it. My work turns spatially resolved kinematics into black hole masses, using two kinds of tracers (stars and cold molecular gas) and, looking ahead, simulated observations for the next generation of telescopes.
 
+- [How it works](#method)
 - [Stellar dynamics](#stellar)
 - [Molecular-gas dynamics](#gas)
 - [Simulations for the Extremely Large Telescope](#elt)
 - [Facilities](#facilities)
+
+---
+
+## How it works {#method}
+
+{% include research-method.html %}
 
 ---
 
