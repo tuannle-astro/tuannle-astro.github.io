@@ -9,4 +9,5 @@
     {% if post.doi and post.doi != "" %}<span><a href="{{ post.doi }}">doi ↗</a></span>{% endif %}
     {% if post.arxiv and post.arxiv != "" %}<span><a href="https://arxiv.org/abs/{{ post.arxiv }}">arXiv ↗</a></span>{% endif %}
   </p>
+  {% if post.highlight and post.highlight != "" %}<p class="pub-highlight">{{ post.highlight }}</p>{% endif %}
 </div>

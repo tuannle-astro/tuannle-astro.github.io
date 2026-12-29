@@ -7,4 +7,5 @@ authors: 'Dieu D. Nguyen, Benjamin D. Boizelle, Hai N. Ngo, Elena Gallo, <b>Tuan
 venue: 'The Astrophysical Journal 1010, 66'
 doi: 'https://doi.org/10.3847/1538-4357/aea151'
 arxiv: '2608.31015'
+highlight: 'Featured in the <a href="https://science.nrao.edu/enews/19.11/">NRAO eNews Science Spotlight</a> (Nov 2026)'
 ---
