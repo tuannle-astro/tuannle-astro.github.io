@@ -137,6 +137,17 @@ html[data-theme="dark"] .pub-authors b {
   color: #a9c7ec;
 }
 
+/* ===== Research: hình từ bài báo ===== */
+.research-fig { display: block; }
+.research-fig img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 0.6em;
+  background: #fff;
+  border-radius: 6px;
+}
+
 /* ===== Outreach: lưới thẻ sự kiện + cửa sổ chi tiết ===== */
 /* Xóa đoạn "Outreach: lưới thẻ sự kiện" cũ trong main.scss rồi dán đoạn này vào cuối file */
 

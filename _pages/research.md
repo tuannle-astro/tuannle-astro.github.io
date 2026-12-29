@@ -30,14 +30,21 @@ We never see a black hole directly in these measurements. What we see is how sta
 
 **The bigger picture.** In the group we apply this approach with JWST/NIRSpec and Keck/OSIRIS adaptive optics to nearby galaxies. One example is NGC 4258, where the stellar-dynamical mass can be checked against the precise maser mass ([Nguyen et al. 2026](https://doi.org/10.3847/1538-4357/ae32f2)). Others include NGC 4736 (Ngo et al., submitted), NGC 5055 ([Ho et al. 2026](https://doi.org/10.3847/1538-4357/aec221)) and M87 (Ngo et al., in prep.).
 
-**My part.** For M81, I separated the non-thermal glow of the active nucleus from the starlight in the JWST/NIRSpec data. This made it possible to build an accurate stellar mass model and extract unbiased stellar kinematics. The result is M<sub>BH</sub> = (4.77 ± 0.37) × 10<sup>7</sup> M<sub>⊙</sub> ([Nguyen, Le et al. 2026](https://doi.org/10.3847/1538-4357/ae64f0)). I led the measurement in IC 342, a bulgeless spiral hidden behind the dust of the Milky Way. There, Keck/OSIRIS K-band spectroscopy reveals a black hole of ~2 × 10<sup>5</sup> M<sub>⊙</sub>, but only once the mass-to-light gradient of the young nuclear star cluster is taken into account (Le et al., submitted). I am now extending this approach to a second dust-obscured nucleus, Maffei 2.
+**My part.** For M81, I separated the non-thermal glow of the active nucleus from the starlight in the JWST/NIRSpec data. This made it possible to build an accurate stellar mass model and extract unbiased stellar kinematics. The result is M<sub>BH</sub> = (4.77 ± 0.37) × 10<sup>7</sup> M<sub>⊙</sub> ([Nguyen, Le et al. 2026](https://doi.org/10.3847/1538-4357/ae64f0)).
 
-{% comment %}
-<figure>
-  <img src="{{ base_path }}/images/research/m81.png" alt="">
-  <figcaption>[Mô tả 1 câu]. From Nguyen, Le et al. (2026, ApJ 1003, 98).</figcaption>
+<figure class="research-fig">
+  <a href="{{ base_path }}/images/research/m81.png"><img src="{{ base_path }}/images/research/m81.png" alt="Maps of M81: intensity, an example spectrum, stellar velocity, velocity dispersion, root-mean-square velocity and starlight fraction" loading="lazy"></a>
+  <figcaption>M81 with JWST/NIRSpec. Top: the nucleus and an example spectral fit. Bottom: stellar velocity, velocity dispersion, their combination V<sub>rms</sub>, and the fraction of light that comes from stars, which drops at the centre where the active nucleus takes over. From <a href="https://doi.org/10.3847/1538-4357/ae64f0">Nguyen, Le et al. (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
-{% endcomment %}
+
+I led the measurement in IC 342, a bulgeless spiral hidden behind the dust of the Milky Way. There, Keck/OSIRIS K-band spectroscopy reveals a black hole of ~2 × 10<sup>5</sup> M<sub>⊙</sub>, but only once the mass-to-light gradient of the young nuclear star cluster is taken into account (Le et al., submitted).
+
+<figure class="research-fig">
+  <a href="{{ base_path }}/images/research/ic342.png"><img src="{{ base_path }}/images/research/ic342.png" alt="Measured stellar velocities in IC 342 compared with models with and without a black hole" loading="lazy"></a>
+  <figcaption>IC 342 with Keck/OSIRIS. Points are the measured stellar V<sub>rms</sub> and coloured lines are the best-fit models. Without a black hole (grey dashed line), the models dip at the centre, where the data rise. The four panels use different assumptions about the image sharpness and stellar orbits. From <a href="https://arxiv.org/abs/2611.24608">Le et al. (submitted)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+I am now extending this approach to a second dust-obscured nucleus, Maffei 2.
 
 ---
 
@@ -49,12 +56,10 @@ We never see a black hole directly in these measurements. What we see is how sta
 
 **My part.** I led the first dynamical black hole mass measurement in the radio galaxy NGC 3862 (3C 264). I modelled the CO(2–1) kinematics of its circumnuclear gas ring with KinMS. To build a clean stellar mass model from HST imaging, I masked the synchrotron jet and the active nucleus and corrected for dust using a colour map. The result is M<sub>BH</sub> ≈ 2 × 10<sup>9</sup> M<sub>⊙</sub> (Le et al., revised).
 
-{% comment %}
-<figure>
-  <img src="{{ base_path }}/images/research/ngc3862.png" alt="">
-  <figcaption>[Mô tả]. Bài đang revised: hỏi nhóm trước khi đăng hình.</figcaption>
+<figure class="research-fig">
+  <a href="{{ base_path }}/images/research/ngc3862.png"><img src="{{ base_path }}/images/research/ngc3862.png" alt="Maps of CO gas in NGC 3862: data in the top row, model in the bottom row" loading="lazy"></a>
+  <figcaption>NGC 3862 with ALMA. CO(2–1) intensity, velocity and velocity dispersion: data (top) and best-fit KinMS model (bottom). From <a href="https://arxiv.org/abs/2611.24393">Le et al. (revised)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; residual panels cropped.</figcaption>
 </figure>
-{% endcomment %}
 
 ---
 
