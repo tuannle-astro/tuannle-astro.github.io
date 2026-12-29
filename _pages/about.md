@@ -20,7 +20,7 @@ I am applying to PhD programs starting in Fall 2027.
 
 Since black holes emit no light, we normally detect them in three ways (to put it playfully): we look at them (the accretion disk imaged by the Event Horizon Telescope), we listen to them (gravitational waves detected by LIGO), and we feel them (their gravitational effect on surrounding matter). *My research focuses on this third way !!!*
 
-In the vicinity of a black hole, there is a small region where its gravity is stronger than everything else around it. We call this its sphere of influence, or SOI. Stars and gas in this region are affectted by the black hole, so they move in distinctive orbits. By accurately measuring these movements with advanced technologies, we can estimate the black hole's mass and explore how it shapes the formation and evolution of its host galaxy.
+In the vicinity of a black hole, there is a small region where its gravity is stronger than everything else around it. We call this its sphere of influence, or SOI. Stars and gas in this region are affected by the black hole, so they move in distinctive orbits. By accurately measuring these movements with advanced technologies, we can estimate the black hole's mass and explore how it shapes the formation and evolution of its host galaxy.
 
 Some examples:
 

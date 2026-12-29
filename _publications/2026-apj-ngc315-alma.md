@@ -6,5 +6,5 @@ date: 2026-10-01
 authors: 'Dieu D. Nguyen, Benjamin D. Boizelle, Hai N. Ngo, Elena Gallo, <b>Tuan N. Le</b>, Sabine Thater, Tien H. T. Ho, Tinh Q. T. Le, Que T. Le, Sam Norcross, Xueyi Li, Huy G. Tong, Nghi K. N. Le, and Huy M. B. Tran'
 venue: 'The Astrophysical Journal 1010, 66'
 doi: 'https://doi.org/10.3847/1538-4357/aea151'
-arxiv: ''
+arxiv: '2608.31015'
 ---

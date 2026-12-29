@@ -21,3 +21,7 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+
+# Private working notes, kept on this computer only
+Claude outputs/
